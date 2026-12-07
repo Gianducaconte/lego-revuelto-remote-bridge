@@ -1,5 +1,7 @@
 # LEGO Revuelto Remote Bridge
 
+![Powered Up remote 88010 → ESP32 bridge → LEGO Technic Lamborghini Revuelto 42214](docs/cover.png)
+
 Drive the **LEGO Technic Lamborghini Revuelto (42214)** with the **LEGO Powered Up train
 remote (88010)**, with no phone and no app. A cheap ESP32 board sits in between: it connects
 to the remote and to the car over Bluetooth at the same time and turns button presses into
